@@ -34,8 +34,6 @@ services:
       - "--interval"
       - "300"
       - "--include-restarting"
-      - "--include-stopped"
-      - "--revive-stopped"
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
     
